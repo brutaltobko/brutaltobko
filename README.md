@@ -1,7 +1,7 @@
 <a href="https://tobko.dev"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=62122A&height=140&section=header&text=BrutalTobko&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40" /></a>
 
 <p align="center">
-  <a href="https://withered.lol"><img src="role.svg" /></a>
+  <a href="https://withered.lol"><img src="roles.svg" /></a>
 </p>
 
 <p align="center">
